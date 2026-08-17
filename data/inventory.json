@@ -1,0 +1,6 @@
+[
+  {"id": "i-0a11", "name": "web-01", "type": "t3.medium", "az": "us-east-1a", "state": "running", "backup": true},
+  {"id": "i-0a12", "name": "web-02", "type": "t3.medium", "az": "us-east-1b", "state": "running", "backup": true},
+  {"id": "i-0b01", "name": "db-01", "type": "m5.large", "az": "us-east-1a", "state": "running", "backup": false},
+  {"id": "i-0c03", "name": "batch-03", "type": "t3.small", "az": "us-east-1c", "state": "stopped", "backup": false}
+]
